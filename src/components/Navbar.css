@@ -1,0 +1,79 @@
+/* .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #1e1e2f, #2d2d4f);
+  padding: 10px 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 60px;
+  max-width: 1190px;
+  margin: 0 auto;
+} */
+
+.nav {
+  position: fixed;                  /* Stays at the top of the page */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;                    /* Ensures it's above other elements */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(30, 30, 47, 0.2); /* Transparent background */
+  backdrop-filter: blur(10px);      /* Glass blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  padding: 10px 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 60px;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.site-title {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #1e1e1e;
+  text-decoration: none;
+}
+
+.site-title .logo {
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+  border-radius: 8px;
+}
+
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: #ffffffcc;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav ul li a:hover {
+  color: #ffffff;
+}
+
+.nav ul li:last-child a {
+  background: linear-gradient(90deg, rgba(255,255,255,0.1), rgba(255,255,255,0.2));
+  border-radius: 20px;
+  padding: 8px 16px;
+  color: #fff;
+  font-weight: 500;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.2);
+}
+ 
+
