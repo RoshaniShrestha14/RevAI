@@ -11,21 +11,24 @@ const Navbar = () => {
       </NavLink>
       <ul>
         <li>
-          <NavLink to="/" end>
+          <NavLink to="/" end className="nav_link">
             Home
           </NavLink>
         </li>
         <li>
-          <NavLink to="/Analyzer">Analyzer</NavLink>
+          <NavLink to="/Analyzer" className="nav_link" >Analyzer</NavLink>
         </li>
         <li>
-          <NavLink to="/Dashboard">Dashboard</NavLink>
+          <NavLink to="/Dashboard" className="nav_link" >Dashboard</NavLink>
         </li>
         <li>
-          <NavLink to="/About">About</NavLink>
+          <NavLink to="/About" className="nav_link" >About</NavLink>
         </li>
         <li>
-          <NavLink to="/Contact">Contact</NavLink>
+          <NavLink to="/Contact" className="nav_link">Contact</NavLink>
+        </li>
+        <li>
+          <NavLink to="/SignUp" className="nav_link">SignUp</NavLink>
         </li>
       </ul>
     </nav>
