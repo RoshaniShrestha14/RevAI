@@ -10,6 +10,8 @@ import AboutUsMission from "./components/AboutUSMission";
 import AboutUsTeam from "./components/AboutUsTeam";
 import ReviewAnalyzer from "./components/ReviewAnalyzer";
 import Login from "./components/Login";
+import ContactUsIntro from "./components/ContactUsIntro";
+import FrequentQuestions from "./components/FrequentQuestions";
 
 function App() {
   return (
@@ -24,6 +26,8 @@ function App() {
       <AboutUsTeam></AboutUsTeam>
       <ReviewAnalyzer></ReviewAnalyzer>
       <Login></Login>
+      <ContactUsIntro></ContactUsIntro>
+      <FrequentQuestions></FrequentQuestions>
     </div>
   );
 }
