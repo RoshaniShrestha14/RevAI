@@ -2,11 +2,11 @@ import React from "react";
 
 const ContactUsIntro = () => {
   return (
-    <div className="bg-white py-16">
-      {/* Top Section */}
+    <div className="bg-white py-15">
+    
       <div className=" py-12 text-center" style={{
-        background:
-          "linear-gradient(90deg, #F0FDFA 0%, #E6FFFA 50%, #CCFBF1 100%)",
+        background:"#38B2AC"
+          // "linear-gradient(90deg, #F0FDFA 0%, #E6FFFA 50%, #CCFBF1 100%)",
       }}>
         <h2 className="text-3xl font-bold text-white mb-2">Get in Touch</h2>
         <p className="text-white/90 max-w-2xl mx-auto">
@@ -23,7 +23,7 @@ const ContactUsIntro = () => {
              bg-white mx-auto mt-10"
 >
   <h3 className="text-lg font-semibold text-gray-900 mb-6">
-    Send Us a message
+    Send Us a Message
   </h3>
 
   <form className="space-y-5">

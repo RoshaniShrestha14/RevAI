@@ -30,6 +30,9 @@ const Navbar = () => {
         <li>
           <NavLink to="/SignUp" className="nav_link">SignUp</NavLink>
         </li>
+        <li>
+          <NavLink to="/Login" className="nav_link">Login</NavLink>
+        </li>
       </ul>
     </nav>
   );

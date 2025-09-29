@@ -1,7 +1,6 @@
 import "@fontsource/inter"; // Defaults to 400 weight
 import React from "react";
 import Navbar from "./components/Navbar";
-import Intro from "./components/Intro";
 import KeyFeatures from "./components/KeyFeatures";
 import HowItWorks from "./components/HowItWorks";
 import ReminderAnalyze from "./components/ReminderAnalyze";
@@ -12,12 +11,16 @@ import ReviewAnalyzer from "./components/ReviewAnalyzer";
 import Login from "./components/Login";
 import ContactUsIntro from "./components/ContactUsIntro";
 import FrequentQuestions from "./components/FrequentQuestions";
+import ReviewCheckerLanding from "./components/ReviewCheckerLanding";
+import { Outlet } from "react-router-dom";
 
 function App() {
   return (
     <div>
-      <Navbar></Navbar>
-      <Intro></Intro>
+      <Navbar />
+      <Outlet />
+      {/* <Navbar></Navbar> */}
+      {/* <ReviewCheckerLanding></ReviewCheckerLanding>
       <KeyFeatures></KeyFeatures>
       <HowItWorks></HowItWorks>
       <ReminderAnalyze></ReminderAnalyze>
@@ -27,7 +30,7 @@ function App() {
       <ReviewAnalyzer></ReviewAnalyzer>
       <Login></Login>
       <ContactUsIntro></ContactUsIntro>
-      <FrequentQuestions></FrequentQuestions>
+      <FrequentQuestions></FrequentQuestions> */}
     </div>
   );
 }
